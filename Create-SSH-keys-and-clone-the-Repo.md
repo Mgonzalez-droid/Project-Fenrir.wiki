@@ -1,4 +1,3 @@
-# Setting Git and SSH Keys
 You will need to setup ssh keys to push to the remote repo without logging in each time. This will streamline the committing process associated with git.
 
 
