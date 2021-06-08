@@ -19,7 +19,9 @@ You will need to copy the contents of the file. You can find it in the File expl
 
 `C:\Users\YourName\.ssh`
 
-Right click the **id_ed25519.pub** file and open with Notepad and copy the contents to your clipboard. It should be something like **ssh-ed25519 ..... youremail@email.com**
+Right click the **id_ed25519.pub** file and open with Notepad and copy the contents to your clipboard. It should be something like
+
+`ssh-ed25519 ..... youremail@email.com`
 
 Now follow the instructions at [This Link](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to add that key to your account.
 
