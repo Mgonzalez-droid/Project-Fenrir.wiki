@@ -1,7 +1,7 @@
 You will need to setup ssh keys to push to the remote repo without logging in each time. This will streamline the committing process associated with git.
 
 
-## 2. Create SSH Key
+## 1. Create SSH Key
 
 Open PowerShell and enter wsl by typing `**wsl**`
 
@@ -25,7 +25,7 @@ Now follow the instructions at [This Link](https://docs.github.com/en/github/aut
 
 
 
-## 3. Clone the Repo
+## 2. Clone the Repo
 From a directory where you would like to clone the project enter the following command in PowerShell:wsl
 
 `git clone git@github.com:Mgonzalez-droid/Project-Fenrir.git`
