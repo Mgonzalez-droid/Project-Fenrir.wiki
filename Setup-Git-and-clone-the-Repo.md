@@ -15,18 +15,17 @@ Just choose the default options when installing and launch **git bash** when com
 
 Create your key
 
-* `ssh-keygen -t ed25519.pub`
+`ssh-keygen -t ed25519.pub`
 
 Next you will be prompted with the following line **Press Enter**
 
-* `> Enter a file in which to save the key (/c/Users/you/.ssh/id_ed25519_sk):[Press enter]
-`
+`> Enter a file in which to save the key (/c/Users/you/.ssh/id_ed25519_sk):[Press enter]`
 
 Next enter a passphrase for your key. **Be sure to remember this passphrase or you will have to do this again**. You can leave it empty as well. You will do this twice.
 
 The following command in git bash will copy the contents of your key to your clipboard as seen the tutorial linked below:
 
- * `$ clip < ~/.ssh/id_ed25519.pub `
+`$ clip < ~/.ssh/id_ed25519.pub `
 
 _*This will not work if you did not choose the default location as mentioned above_
 
@@ -37,7 +36,7 @@ Now follow the instructions at [This Link](https://docs.github.com/en/github/aut
 ## 3. Clone the Repo
 From a directory where you would like to clone the project enter the following command in git bash:
 
-* `git clone git@github.com:Mgonzalez-droid/Project-Fenrir.git`
+`git clone git@github.com:Mgonzalez-droid/Project-Fenrir.git`
 
 You will be prompted to enter the password for your ssh key you defined earlier.
 
