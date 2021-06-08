@@ -4,6 +4,6 @@
 
 2. [Setup the Virtual Environment](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setting-up-the-Virtual-Environment)
 
-3. Setting up in PyCharm or other IDEs (coming soon)
+3. [Setting up PyCharm](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setting-Up-in-PyCharm)
 
 3. Branching for development(coming soon)
