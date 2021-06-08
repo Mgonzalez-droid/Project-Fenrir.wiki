@@ -1,6 +1,6 @@
 ## Setting up the Development Environment on Windows 10
 
-1. [Setup Git and SSH Keys](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setup-Git-and-clone-the-Repo)
+1. [Create SSH Keys and Clone the Repo](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setup-Git-and-clone-the-Repo)
 
 2. Setup PyCharm
 
