@@ -1,5 +1,3 @@
-# Setting up in PyCharm
-
 ## 1. Open the project in PyCharm
 
 `File > Open > Project-Fenrir`
