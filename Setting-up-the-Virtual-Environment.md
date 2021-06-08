@@ -1,6 +1,6 @@
 ## 1. Ensure Python is installed on Windows. 
 
-In class we installed it on wsl and that will not work for our use case.
+In class we installed python it on wsl and that will not work for our use case.
 
 You can check if you have python installed using git bash and entering the command:
 
