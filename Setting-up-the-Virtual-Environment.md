@@ -57,7 +57,11 @@ A blank window should appear and this confirms you have installed all the correc
 ## 4. Deactivate Virtual Environment
 
 To close your virtual environment enter the following command in PowerShell:
+
 `deactivate`
+
+
+
 
 
 
