@@ -31,16 +31,19 @@ Navigate to the project directory (path/to/dir/Project-Fenrir/)
 
 Once in the **Project-Fenrir** directory enter the following command in PowerShell:
 
+
 `python -m venv venv`
 
 This creates a virtual environment in the directory.
 
 Now run the following command to activate the virtual environment:
+
 `.\venv\Scripts\Activate.ps1`
 
 You should see (venv) pre-pended to the command line.
 
 Now you can run the following command to install the dependencies(arcade library):
+
 
 `pip install -r requirements.txt`
 
@@ -49,6 +52,7 @@ This should install arcade and all the dependencies associated with the library.
 ## 3. Test your install
 
 From the root directory of the project (Project-Fenrir), enter the following command in PowerShell:
+
 `python3 fenrir`
 
 A blank window should appear and this confirms you have installed all the correct dependencies and the virtual environment.`
