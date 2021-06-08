@@ -2,6 +2,6 @@
 
 1. [Create SSH Keys and Clone the Repo](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setup-Git-and-clone-the-Repo)
 
-2. Setup PyCharm
+2. [Setting up in PyCharm](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setting-Up-in-PyCharm)
 
 3. Branching for development(coming soon)
