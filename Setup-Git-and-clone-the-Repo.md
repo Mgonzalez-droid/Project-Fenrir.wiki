@@ -45,6 +45,7 @@ You will be prompted to enter the password for your ssh key you defined earlier.
 That is it now your repo is setup with ssh keys on your machine and you will be able to move on to the next step of installing the Virtual Environment.
 
 
+Next you can follow the steps [Here](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setting-up-the-Virtual-Environment) to setup the virtual environment and install dependencies.
 
 
 
