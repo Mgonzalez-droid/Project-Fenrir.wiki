@@ -14,7 +14,7 @@ Now click **WSL** and make sure the linux distribution is **Ubuntu 20.04** and t
 
 click **ok**
 
-### 2. Update the Build Configuration
+### 3. Update the Build Configuration
 
 In the top toolbar you should see a text box with **Add Configuration...** click that.
 
