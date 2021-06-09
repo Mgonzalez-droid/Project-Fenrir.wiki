@@ -7,7 +7,7 @@ Open PowerShell and enter wsl by typing `**wsl**`
 
 Create your key
 
-`ssh-keygen -t ed25519.pub email@domain.com`
+`$ ssh-keygen -t ed25519 -C "your_email@example.com"`
 
 Next you will be prompted with the following line **Press Enter**
 
