@@ -4,4 +4,4 @@
 
 2. [Setting up in PyCharm](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Setting-Up-in-PyCharm)
 
-3. Branching for development(coming soon)
+3. [Branching for Dev](https://github.com/Mgonzalez-droid/Project-Fenrir/wiki/Git-Branching)
