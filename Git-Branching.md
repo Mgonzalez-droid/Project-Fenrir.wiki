@@ -3,7 +3,7 @@ You need to pull changes before creating new branches or you will be behind. Ent
 
 `git pull`
 
-## 1. Switch to your teams branch
+## 1. Switch to your team's branch
 
 Type in the following command in git bash or wsl:
 
