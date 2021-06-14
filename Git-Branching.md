@@ -1,3 +1,8 @@
+## 0. Pull changes
+You need to pull changes before creating new branches or you will be behind. Enter the following command then continue:
+
+`git pull`
+
 ## 1. Switch to your teams branch
 
 Type in the following command in git bash or wsl:
