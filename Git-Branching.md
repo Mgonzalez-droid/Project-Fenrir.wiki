@@ -36,7 +36,7 @@ If you want to delete your branch use the commands below to delete locally and r
 
 **Local Delete:** `git branch -d dev-teamName-featurename`
 
-**Remote Delete:** `git push origin --delete feature/login`
+**Remote Delete:** `git push origin --delete dev-teamName-featurename`
 
 
 
